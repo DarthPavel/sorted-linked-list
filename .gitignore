@@ -1,0 +1,28 @@
+# Composer
+/vendor/
+/composer.lock
+
+# PHPUnit
+.phpunit.result.cache
+
+# IDEs
+/.idea/
+/.vscode/
+/*.sublime-project
+/*.sublime-workspace
+
+# MacOS
+.DS_Store
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# PHPUnit coverage reports
+coverage/
+phpunit.coverage.xml
+phpunit.coverage.html
